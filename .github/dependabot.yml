@@ -2,6 +2,8 @@ version: 2
 updates:
   - package-ecosystem: "github-actions"
     directory: "/"
+    # Maintenance pause: retain configuration without opening version updates.
+    open-pull-requests-limit: 0
     schedule:
       interval: "weekly"
     # Collapse all action bumps into one PR/week, matching
