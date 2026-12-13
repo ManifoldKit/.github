@@ -1,13 +1,18 @@
 # ManifoldKit
 
+**Maintenance paused — 13 December 2026.** ManifoldKit development and upstream
+maintenance are inactive. There is no timetable for reviews, merges, fixes,
+releases, compatibility updates, or security responses. Published code and
+releases remain available; forks and adaptations are welcome under each
+repository's license. There is no scheduled return date.
+
+The overview below describes the preserved implementation.
+
 **A full-stack, multi-backend AI chat framework for Apple platforms.** Import one umbrella
 package and get a SwiftUI `ChatView`, the `ConversationRuntime` turn loop
 (send / regenerate / edit / cancel / branch), SwiftData persistence, model download &
 management UI, and inference backends spanning on-device (MLX, llama.cpp, Apple Foundation
 Models) and cloud (OpenAI, Anthropic, Ollama, LAN) — all behind one `InferenceBackend` protocol.
-
-Competitors ship a single layer; ManifoldKit ships the assembled product and the wiring
-between layers.
 
 ### Packages
 
@@ -22,4 +27,4 @@ between layers.
 
 - 🌐 [manifoldkit.com](https://manifoldkit.com)
 - 📘 [Documentation](https://docs.manifoldkit.com/documentation/manifoldkit/)
-- 🚀 [Quickstart](https://github.com/ManifoldKit/ManifoldKit#hello-world) · iOS 18+ / macOS 15+ · Swift 6
+- 🚀 [Quickstart](https://github.com/ManifoldKit/ManifoldKit#hello-world) · iOS 26+ / macOS 26+ · Swift 6

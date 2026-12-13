@@ -1,25 +1,21 @@
 # Security Policy
 
-This file is the default security policy for every repository in the
-ManifoldKit organization that does not define its own `SECURITY.md`.
+**Maintenance paused — 13 December 2026.** This is the default policy for
+ManifoldKit organization repositories without their own SECURITY.md.
+
+## Supported versions
+
+No versions receive upstream security maintenance during this pause. Existing
+source and releases remain available as-is. There is no security-update or
+compatibility-update timetable.
 
 ## Reporting a vulnerability
 
-Please report security vulnerabilities privately — do not open a public
-issue or discussion.
+There is no monitored upstream vulnerability-reporting channel or commitment
+to acknowledge, triage, route, or patch reports during the pause. Previous
+reporting and response expectations are withdrawn. Do not rely on an upstream
+response when deciding whether to use the preserved code.
 
-Use GitHub's private vulnerability reporting on
-[ManifoldKit/ManifoldKit](https://github.com/ManifoldKit/ManifoldKit/security/advisories/new)
-("Report a vulnerability" under the Security tab). This works for issues in
-any ManifoldKit repository, not just core — if you're unsure where a
-vulnerability lives, report it there and it will be routed to the right
-repo.
-
-Include as much detail as you can: affected repo/version, a description of
-the issue, and steps to reproduce.
-
-## Scope
-
-This policy covers the code in ManifoldKit organization repositories.
-Vulnerabilities in third-party dependencies should be reported to the
-upstream project as well, where applicable.
+Maintainers of forks are responsible for their own dependency updates,
+security assessment, reporting process, and fixes. Vulnerabilities in
+third-party dependencies can be reported to their active upstream projects.
